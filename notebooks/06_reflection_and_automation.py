@@ -22,6 +22,9 @@
 # MAGIC - Temp views created in one section are immediately available in the next. With separate notebooks you would need to reload data or re-register views at the start of each one.
 # MAGIC - For a project of this size, one notebook is easier to follow from top to bottom, easier to share, and easier to run in one go. Multiple notebooks make more sense when the project is large enough that different teams own different parts, or when individual steps need to be scheduled independently.
 # MAGIC
+# MAGIC *UPD*
+# MAGIC I splitted my long notebook into part, that can be used for job.
+# MAGIC
 # MAGIC 2. Where are the heavier steps in the project?
 # MAGIC
 # MAGIC From perfomance perspective, the two joins on customer_id and account_id in the silver preparation section. The gold section adds more weight with multiple aggregations across the full silver dataset.
@@ -126,4 +129,5 @@
 
 # Optional:
 # If the Jobs feature is available in your workspace, create the job in the UI and include a screenshot or short description here.
+
 
