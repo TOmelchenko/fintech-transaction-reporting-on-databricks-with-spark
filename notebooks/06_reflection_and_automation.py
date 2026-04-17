@@ -127,9 +127,15 @@
 
 # COMMAND ----------
 
+# MAGIC %md
 # MAGIC Optional:
 # MAGIC If the Jobs feature is available in your workspace, create the job in the UI and include a screenshot or short description here.
-# MAGIC ![](https://github.com/cloud-data-engineering/fintech-transaction-reporting-on-databricks-with-spark-TOmelchenko/blob/main/screenshots/daily_finance_reporting - job.png)
-# MAGIC 
-# MAGIC ![](https://github.com/cloud-data-engineering/fintech-transaction-reporting-on-databricks-with-spark-TOmelchenko/blob/main/screenshots/daily_finance_reporting - job_runs.png)
+# MAGIC
 
+# COMMAND ----------
+
+# MAGIC %md
+# MAGIC ![Job tasks](https://github.com/cloud-data-engineering/fintech-transaction-reporting-on-databricks-with-spark-TOmelchenko/blob/main/screenshots/daily_finance_reporting - job.png)
+# MAGIC
+# MAGIC ![Job runs](https://github.com/cloud-data-engineering/fintech-transaction-reporting-on-databricks-with-spark-TOmelchenko/blob/main/screenshots/daily_finance_reporting - job_runs.png)
+# MAGIC
